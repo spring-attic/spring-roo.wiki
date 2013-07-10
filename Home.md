@@ -1,1 +1,5 @@
 Welcome to the spring-roo wiki!
+
+As <http://forum.springsource.org> is killing by 10 min for registration and then no guarantee that my post will get after I press Enter (I live in Beijing), also as issue tracker is disabled, wiki hopefully can do a bit help.
+
+Q: Is there way to change Roo's CTRL+SPACE key combination into other? (CTRL+SPACE is default on hundred millions PC in China to switch keyboard layout.)
