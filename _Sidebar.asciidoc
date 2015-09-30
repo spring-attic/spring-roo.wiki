@@ -2,4 +2,15 @@
 
 http://github.com/spring-projects/spring-roo/wiki[Home]
 
+= Roadmap
+
+http://spring.io/blog/2015/03/30/looking-ahead-to-spring-roo-2-0[Looking ahead to Spring Roo 2.0]
+
 = Release Notes
+
+
+= Links
+
+http://projects.spring.io/spring-roo/[Spring Roo Project]
+
+http://www.disid.com/en/[DISID, Project Lead]
