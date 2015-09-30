@@ -24,9 +24,6 @@ This release fixes the following issues:
 
 It is highly recommended that all Spring Roo users upgrade to this version.
 
-For full details on the changes made in the release, please refer to the
-[Release Note in Jira](https://jira.spring.io/jira/secure/ReleaseNote.jspa?projectId=10340&version=15266)
-
 For more project specific information please see the
 [Site](http://projects.spring.io/spring-roo/) | [Source code in Github](https://github.com/spring-projects/spring-roo) | [Issues in Jira](https://jira.spring.io/browse/ROO)
 
