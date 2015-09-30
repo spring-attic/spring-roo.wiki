@@ -3,7 +3,7 @@
 On behalf on the Spring Roo team at DISID Corporation, I am pleased to announce
 that Spring Roo 1.3.2 has been released!
 
-After one month of publication of Spring Roo 1.3.2.RC1,
+After publication of Spring Roo 1.3.2.RC1,
 no new registered issues, no new user reports and no new critical bugs to fix.
 
 Spring Roo jar files have been published to Maven Central.
@@ -28,7 +28,7 @@ For full details on the changes made in the release, please refer to the
 [Release Note in Jira](https://jira.spring.io/jira/secure/ReleaseNote.jspa?projectId=10340&version=15266)
 
 For more project specific information please see the
-[Site](http://projects.spring.io/spring-roo/) | [GitHub](https://github.com/spring-projects/spring-roo) | [Issues in Jira](https://jira.spring.io/browse/ROO)
+[Site](http://projects.spring.io/spring-roo/) | [Source code in Github](https://github.com/spring-projects/spring-roo) | [Issues in Jira](https://jira.spring.io/browse/ROO)
 
 Thanks to the awesome users who came up with useful bug reports and suggestions.
 
