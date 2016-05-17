@@ -1,6 +1,6 @@
 # Spring Roo 2.0.0.M2 
 
-On behalf on the Spring Roo team at DISID Corporation, we are pleased to announce that Spring Roo 2.0.0.M2 has been released!
+On behalf on the Spring Roo team at DISID Corporation, I'm pleased to announce that Spring Roo 2.0.0.M2 has been released!
 
 The main goal of this Spring Roo version was to update code generation to use latest Spring technologies:
 
