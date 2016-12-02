@@ -4,7 +4,7 @@ On behalf on the Spring Roo team at DISID Corporation, I'm pleased to announce t
 
 M3 generates fully functional Spring applications, this release includes important changes in the architecture of the generated applications, that should be compatible with the improvements that the RC1 will introduce but it is not guaranteed, so the projects generated with the M3 might not been upgraded automatically by the RC1.
 
-The significant new features since the [second milestone](https://spring.io/blog/2016/05/18/spring-roo-2-0-0m2-released) are:
+The significant new features since the [second milestone](https://github.com/spring-projects/spring-roo/wiki/Spring-Roo-2.0.0.M2-Release-Notes) are:
 
 * Improved entity relationship support.
 * Master-detail views generation for easier entity relationships management.
